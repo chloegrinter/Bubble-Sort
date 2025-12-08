@@ -1,5 +1,5 @@
 
-#Insertion Sort
+#Bubble Sort
 
 List1 = [6,3,5,4,7,8,1,9,2]        #
 value1= List1[0]
@@ -23,4 +23,5 @@ while ordered == False:
     if loopnum == 100:
         ordered = True
     else:
+
         pass
